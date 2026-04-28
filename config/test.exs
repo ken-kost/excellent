@@ -1,4 +1,8 @@
 import Config
+config :excellent, Oban, testing: :manual
+config :excellent, token_signing_secret: "hu4nkf27FIPnycI9x4y9Ov6sgxFwFW+6"
+config :bcrypt_elixir, log_rounds: 1
+config :ash, policies: [show_policy_breakdowns?: true], disable_async?: true
 
 # Configure your database
 #

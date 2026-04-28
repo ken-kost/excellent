@@ -1,4 +1,5 @@
 import Config
+config :ash, policies: [show_policy_breakdowns?: true]
 
 # Configure your database
 config :excellent, Excellent.Repo,
@@ -68,7 +69,7 @@ config :excellent, ExcellentWeb.Endpoint,
   ]
 
 # Enable dev routes for dashboard and mailbox
-config :excellent, dev_routes: true
+config :excellent, dev_routes: true, token_signing_secret: "iG5eKpRK2cCKSKhIvd0ykMyPiWhQG//U"
 
 # Do not include metadata nor timestamps in development logs
 config :logger, :default_formatter, format: "[$level] $message\n"
