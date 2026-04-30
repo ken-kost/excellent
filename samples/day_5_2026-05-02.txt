@@ -1,0 +1,83 @@
+SlotIndex: 50501
+Date: 2026-05-02
+Planned Start: 08.00
+Program Code: KIDS-SAT
+Program Name: Kids Saturday
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 20
+Rate Card: Standard
+Base Price: 600
+Currency: EUR
+Status: Open
+
+SlotIndex: 50502
+Date: 2026-05-02
+Planned Start: 11.30
+Program Code: SPORT-LV
+Program Name: Sports Live
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 3000
+Currency: EUR
+Status: Booked
+
+SlotIndex: 50503
+Date: 2026-05-02
+Planned Start: 14.45
+Program Code: FOOT-MTC
+Program Name: Football Match
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 45
+Rate Card: Top
+Base Price: 2800
+Currency: EUR
+Status: Booked
+
+SlotIndex: 50504
+Date: 2026-05-02
+Planned Start: 18.00
+Program Code: FAM-MOV
+Program Name: Family Movie
+Break #: 3
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 2400
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 50505
+Date: 2026-05-02
+Planned Start: 21.30
+Program Code: SAT-NIGHT
+Program Name: Saturday Night Live
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1700
+Currency: EUR
+Status: Open
+
+SlotIndex: 50506
+Date: 2026-05-02
+Planned Start: 23.45
+Program Code: LATE-MOV
+Program Name: Late Movie
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 45
+Rate Card: Standard
+Base Price: 900
+Currency: EUR
+Status: Open

@@ -7,16 +7,6 @@
 # General application configuration
 import Config
 
-config :ex_cldr, default_backend: Excellent.Cldr
-config :ash_oban, pro?: false
-
-config :excellent, Oban,
-  engine: Oban.Engines.Basic,
-  notifier: Oban.Notifiers.Postgres,
-  queues: [default: 10],
-  repo: Excellent.Repo,
-  plugins: [{Oban.Plugins.Cron, []}]
-
 config :ash,
   allow_forbidden_field_for_relationships_by_default?: true,
   include_embedded_source_by_default?: false,
@@ -24,13 +14,11 @@ config :ash,
   default_page_type: :keyset,
   policies: [no_filter_static_forbidden_reads?: false],
   keep_read_action_loads_when_loading?: false,
-  default_actions_require_atomic?: true,
+  default_actions_require_atomic?: false,
   read_action_after_action_hooks_in_order?: true,
   bulk_actions_default_to_errors?: true,
   transaction_rollback_on_error?: true,
-  redact_sensitive_values_in_errors?: true,
-  known_types: [AshPostgres.Timestamptz, AshPostgres.TimestamptzUsec, AshMoney.Types.Money],
-  custom_types: [money: AshMoney.Types.Money]
+  redact_sensitive_values_in_errors?: true
 
 config :spark,
   formatter: [
@@ -64,10 +52,8 @@ config :spark,
   ]
 
 config :excellent,
-  ecto_repos: [Excellent.Repo],
   generators: [timestamp_type: :utc_datetime],
-  ash_domains: [Excellent.Accounts],
-  ash_authentication: [return_error_on_invalid_magic_link_token?: true]
+  ash_domains: [Excellent.Slots]
 
 # Configure the endpoint
 config :excellent, ExcellentWeb.Endpoint,
@@ -79,15 +65,6 @@ config :excellent, ExcellentWeb.Endpoint,
   ],
   pubsub_server: Excellent.PubSub,
   live_view: [signing_salt: "Ig/rQ/Rn"]
-
-# Configure the mailer
-#
-# By default it uses the "Local" adapter which stores the emails
-# locally. You can see the emails in your browser, at "/dev/mailbox".
-#
-# For production it's recommended to configure a different adapter
-# at the `config/runtime.exs`.
-config :excellent, Excellent.Mailer, adapter: Swoosh.Adapters.Local
 
 # Configure esbuild (the version is required)
 config :esbuild,

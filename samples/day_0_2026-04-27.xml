@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>27101</slotIndex>
+    <date>2026-04-27</date>
+    <plannedStart>06:30:00</plannedStart>
+    <programCode>SUNRISE</programCode>
+    <programName>Sunrise Magazine</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>15</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>520</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>27102</slotIndex>
+    <date>2026-04-27</date>
+    <plannedStart>09:45:00</plannedStart>
+    <programCode>MORN-SHOW</programCode>
+    <programName>Morning Show</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Premium</rateCard>
+    <basePrice>950</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>27103</slotIndex>
+    <date>2026-04-27</date>
+    <plannedStart>12:30:00</plannedStart>
+    <programCode>NEWS-MID</programCode>
+    <programName>Midday News</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1250</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>27104</slotIndex>
+    <date>2026-04-27</date>
+    <plannedStart>16:00:00</plannedStart>
+    <programCode>TALK-AFT</programCode>
+    <programName>Afternoon Talk</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>2</position>
+    <durationSeconds>20</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>780</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>27105</slotIndex>
+    <date>2026-04-27</date>
+    <plannedStart>19:30:00</plannedStart>
+    <programCode>NEWS-EVE</programCode>
+    <programName>Evening News</programName>
+    <breakNumber>3</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1650</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>27106</slotIndex>
+    <date>2026-04-27</date>
+    <plannedStart>21:30:00</plannedStart>
+    <programCode>CRIME-S1</programCode>
+    <programName>Crime Series</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2050</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+</slots>

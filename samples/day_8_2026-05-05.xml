@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>80501</slotIndex>
+    <date>2026-05-05</date>
+    <plannedStart>07:00:00</plannedStart>
+    <programCode>SUNRISE</programCode>
+    <programName>Sunrise Magazine</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>15</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>560</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>80502</slotIndex>
+    <date>2026-05-05</date>
+    <plannedStart>09:00:00</plannedStart>
+    <programCode>COOK</programCode>
+    <programName>Cooking with Friends</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>2</position>
+    <durationSeconds>25</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>720</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>80503</slotIndex>
+    <date>2026-05-05</date>
+    <plannedStart>12:15:00</plannedStart>
+    <programCode>NEWS-MID</programCode>
+    <programName>Midday News</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1150</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>80504</slotIndex>
+    <date>2026-05-05</date>
+    <plannedStart>15:30:00</plannedStart>
+    <programCode>LIFE-MIX</programCode>
+    <programName>Lifestyle Mix</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>20</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>820</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>80505</slotIndex>
+    <date>2026-05-05</date>
+    <plannedStart>19:15:00</plannedStart>
+    <programCode>QUIZ-NT</programCode>
+    <programName>Quiz Night</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1450</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>80506</slotIndex>
+    <date>2026-05-05</date>
+    <plannedStart>22:45:00</plannedStart>
+    <programCode>LATE-TLK</programCode>
+    <programName>Late Talk</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>920</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+</slots>

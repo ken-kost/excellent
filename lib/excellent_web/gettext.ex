@@ -21,5 +21,5 @@ defmodule ExcellentWeb.Gettext do
 
   See the [Gettext Docs](https://hexdocs.pm/gettext) for detailed usage.
   """
-  use Gettext.Backend, otp_app: :excellent
+  use Gettext.Backend, otp_app: :excellent, default_locale: "hr", locales: ~w(en hr)
 end

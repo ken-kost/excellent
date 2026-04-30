@@ -1,0 +1,483 @@
+## This file is a PO Template file.
+##
+## "msgid"s here are often extracted from source code.
+## Add new messages manually only if they're dynamic
+## messages that can't be statically extracted.
+##
+## Run "mix gettext.extract" to bring this file up to
+## date. Leave "msgstr"s empty as changing them here has no
+## effect: edit them in PO (.po) files instead.
+#
+msgid ""
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:617
+#, elixir-autogen, elixir-format
+msgid "%{count} red"
+msgid_plural "%{count} redaka"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/excellent_web/components/core_components.ex:368
+#, elixir-autogen, elixir-format
+msgid "Actions"
+msgstr ""
+
+#: lib/excellent_web/components/layouts.ex:103
+#: lib/excellent_web/components/layouts.ex:115
+#, elixir-autogen, elixir-format
+msgid "Attempting to reconnect"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:662
+#: lib/excellent_web/live/home_live.ex:1203
+#: lib/excellent_web/live/slot_live.ex:62
+#, elixir-autogen, elixir-format
+msgid "Cijena"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:661
+#: lib/excellent_web/live/slot_live.ex:60
+#, elixir-autogen, elixir-format
+msgid "Cjenik"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:325
+#, elixir-autogen, elixir-format
+msgid "Datoteka"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:1207
+#, elixir-autogen, elixir-format
+msgid "Datoteka je prevelika."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:836
+#: lib/excellent_web/live/home_live.ex:907
+#, elixir-autogen, elixir-format
+msgid "Datoteka ne sadrži ispravne retke."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:655
+#: lib/excellent_web/live/slot_live.ex:54
+#, elixir-autogen, elixir-format
+msgid "Datum"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:1209
+#, elixir-autogen, elixir-format
+msgid "Dozvoljena je samo jedna datoteka."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:658
+#, elixir-autogen, elixir-format
+msgid "Naziv programa"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:671
+#, elixir-autogen, elixir-format
+msgid "Nema rezultata."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:910
+#, elixir-autogen, elixir-format
+msgid "Nije moguće učitati datoteku."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:986
+#, elixir-autogen, elixir-format
+msgid "Objava nije uspjela. Pokušajte ponovno."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:745
+#, elixir-autogen, elixir-format
+msgid "Objavi"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:743
+#, elixir-autogen, elixir-format
+msgid "Objavljujem…"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:321
+#, elixir-autogen, elixir-format
+msgid "Odaberite .xlsx datoteku do veličine 5 MB."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:733
+#, elixir-autogen, elixir-format
+msgid "Otkaži"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:656
+#: lib/excellent_web/live/slot_live.ex:55
+#, elixir-autogen, elixir-format
+msgid "Planirani početak"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:71
+#, elixir-autogen, elixir-format
+msgid "Pregled rasporeda za odabrani dan i uvoz iz Excel dokumenta"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:615
+#, elixir-autogen, elixir-format
+msgid "Pregled uvoza"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:630
+#, elixir-autogen, elixir-format
+msgid "Pretraži"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:635
+#, elixir-autogen, elixir-format
+msgid "Pretraži po programu, šifri, statusu…"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:621
+#, elixir-autogen, elixir-format
+msgid "Prikazano: %{shown} od %{total}"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:69
+#, elixir-autogen, elixir-format
+msgid "Raspored slotova"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:977
+#, elixir-autogen, elixir-format
+msgid "Slotovi su uspješno objavljeni."
+msgstr ""
+
+#: lib/excellent_web/components/layouts.ex:110
+#, elixir-autogen, elixir-format
+msgid "Something went wrong!"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:640
+#: lib/excellent_web/live/home_live.ex:664
+#: lib/excellent_web/live/home_live.ex:1185
+#: lib/excellent_web/live/slot_live.ex:65
+#, elixir-autogen, elixir-format
+msgid "Status"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:642
+#, elixir-autogen, elixir-format
+msgid "Svi"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:660
+#: lib/excellent_web/live/home_live.ex:1198
+#: lib/excellent_web/live/slot_live.ex:59
+#, elixir-autogen, elixir-format
+msgid "Trajanje (s)"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:338
+#, elixir-autogen, elixir-format
+msgid "Ukloni"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:88
+#, elixir-autogen, elixir-format
+msgid "Uvezi Excel dokument"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:319
+#, elixir-autogen, elixir-format
+msgid "Uvoz Excel dokumenta"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:948
+#, elixir-autogen, elixir-format
+msgid "Uvoz otkazan."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:361
+#: lib/excellent_web/live/home_live.ex:455
+#, elixir-autogen, elixir-format
+msgid "Učitaj"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:833
+#: lib/excellent_web/live/home_live.ex:862
+#: lib/excellent_web/live/home_live.ex:904
+#, elixir-autogen, elixir-format
+msgid "Učitano %{count} redaka."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:663
+#, elixir-autogen, elixir-format
+msgid "Valuta"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:659
+#: lib/excellent_web/live/home_live.ex:1184
+#: lib/excellent_web/live/slot_live.ex:56
+#, elixir-autogen, elixir-format
+msgid "Vrsta bloka"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:1208
+#, elixir-autogen, elixir-format
+msgid "Vrsta datoteke nije podržana."
+msgstr ""
+
+#: lib/excellent_web/components/layouts.ex:98
+#, elixir-autogen, elixir-format
+msgid "We can't find the internet"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:354
+#: lib/excellent_web/live/home_live.ex:448
+#: lib/excellent_web/live/home_live.ex:526
+#, elixir-autogen, elixir-format
+msgid "Zatvori"
+msgstr ""
+
+#: lib/excellent_web/components/core_components.ex:74
+#, elixir-autogen, elixir-format
+msgid "close"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:657
+#: lib/excellent_web/live/home_live.ex:1183
+#: lib/excellent_web/live/slot_live.ex:53
+#, elixir-autogen, elixir-format
+msgid "Šifra programa"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:654
+#: lib/excellent_web/live/home_live.ex:1182
+#: lib/excellent_web/live/slot_live.ex:52
+#, elixir-autogen, elixir-format
+msgid "Šifra slota"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:244
+#, elixir-autogen, elixir-format
+msgid "Prethodni"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:299
+#, elixir-autogen, elixir-format
+msgid "Sljedeći"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:57
+#, elixir-autogen, elixir-format
+msgid "Broj bloka"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:50
+#, elixir-autogen, elixir-format
+msgid "Detalji slota"
+msgstr ""
+
+#: lib/excellent_web/controllers/auth_controller.ex:11
+#, elixir-autogen, elixir-format
+msgid "Lozinka je uspješno postavljena."
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:31
+#, elixir-autogen, elixir-format
+msgid "Natrag na raspored"
+msgstr ""
+
+#: lib/excellent_web/components/layouts.ex:62
+#, elixir-autogen, elixir-format
+msgid "Odjava"
+msgstr ""
+
+#: lib/excellent_web/controllers/auth_controller.ex:34
+#, elixir-autogen, elixir-format
+msgid "Odjavljeni ste."
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:58
+#, elixir-autogen, elixir-format
+msgid "Pozicija"
+msgstr ""
+
+#: lib/excellent_web/controllers/auth_controller.ex:25
+#, elixir-autogen, elixir-format
+msgid "Prijava nije uspjela."
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:37
+#, elixir-autogen, elixir-format
+msgid "Slot"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:114
+#, elixir-autogen, elixir-format
+msgid "Slot je zatvoren."
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:17
+#, elixir-autogen, elixir-format
+msgid "Slot nije pronađen."
+msgstr ""
+
+#: lib/excellent_web/controllers/auth_controller.ex:12
+#, elixir-autogen, elixir-format
+msgid "Uspješno ste prijavljeni."
+msgstr ""
+
+#: lib/excellent_web/controllers/auth_controller.ex:10
+#, elixir-autogen, elixir-format
+msgid "Vaša e-mail adresa je potvrđena."
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:79
+#, elixir-autogen, elixir-format
+msgid "Zatvaram…"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:120
+#, elixir-autogen, elixir-format
+msgid "Zatvaranje nije uspjelo."
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:82
+#, elixir-autogen, elixir-format
+msgid "Zatvori slot"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:485
+#, elixir-autogen, elixir-format
+msgid "Ispustite uzorak ovdje za uvoz"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:490
+#, elixir-autogen, elixir-format
+msgid "Nema dostupnih uzoraka."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:875
+#, elixir-autogen, elixir-format
+msgid "Nije moguće obraditi tekst."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:839
+#, elixir-autogen, elixir-format
+msgid "Nije moguće učitati uzorak."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:253
+#, elixir-autogen, elixir-format
+msgid "Odaberi tjedan"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:170
+#, elixir-autogen, elixir-format
+msgid "Otkazan"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:166
+#, elixir-autogen, elixir-format
+msgid "Otvoren"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:475
+#, elixir-autogen, elixir-format
+msgid "Povucite ili dodirnite uzorak za uvoz."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:711
+#, elixir-autogen, elixir-format
+msgid "Prethodna"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:708
+#, elixir-autogen, elixir-format
+msgid "Prethodna stranica"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:241
+#, elixir-autogen, elixir-format
+msgid "Prethodni tjedan"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:167
+#: lib/excellent_web/live/slot_live.ex:168
+#, elixir-autogen, elixir-format
+msgid "Rezerviran"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:720
+#, elixir-autogen, elixir-format
+msgid "Sljedeća"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:718
+#, elixir-autogen, elixir-format
+msgid "Sljedeća stranica"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:297
+#, elixir-autogen, elixir-format
+msgid "Sljedeći tjedan"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:700
+#, elixir-autogen, elixir-format
+msgid "Stranica %{page} od %{total}"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:383
+#, elixir-autogen, elixir-format
+msgid "Svaki stupac upišite u zasebnom retku u obliku 'Naziv: vrijednost'. Razdvojite slotove praznim redom."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:390
+#, elixir-autogen, elixir-format
+msgid "Tekst"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:868
+#, elixir-autogen, elixir-format
+msgid "Tekst ne sadrži ispravne retke."
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:256
+#, elixir-autogen, elixir-format
+msgid "Tjedan"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:133
+#, elixir-autogen, elixir-format
+msgid "Tjedan %{from} – %{to}"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:95
+#, elixir-autogen, elixir-format
+msgid "Uvezi Text dokument"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:102
+#, elixir-autogen, elixir-format
+msgid "Uvezi Uzorak"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:381
+#, elixir-autogen, elixir-format
+msgid "Uvoz Text dokumenta"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:473
+#, elixir-autogen, elixir-format
+msgid "Uzorci"
+msgstr ""
+
+#: lib/excellent_web/live/home_live.ex:397
+#, elixir-autogen, elixir-format
+msgid "Učitaj iz datoteka"
+msgstr ""
+
+#: lib/excellent_web/live/slot_live.ex:169
+#, elixir-autogen, elixir-format
+msgid "Zatvoren"
+msgstr ""

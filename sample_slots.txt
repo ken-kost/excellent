@@ -1,0 +1,69 @@
+SlotIndex: 10101
+Date: 2026-06-01
+Planned Start: 07.25
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Premium
+Base Price: 600
+Currency: EUR
+Status: Open
+
+SlotIndex: 10102
+Date: 2026-06-01
+Planned Start: 07.26
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 1
+Break Type: Standard
+Position: 2
+Duration (s): 15
+Rate Card: Premium
+Base Price: 600
+Currency: EUR
+Status: Open
+
+SlotIndex: 10103
+Date: 2026-06-01
+Planned Start: 07.27
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 1
+Break Type: Standard
+Position: 3
+Duration (s): 30
+Rate Card: Premium
+Base Price: 1200
+Currency: EUR
+Status: Open
+
+SlotIndex: 20201
+Date: 2026-06-02
+Planned Start: 18.45
+Program Code: NEWS-EVE
+Program Name: Evening News
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1500
+Currency: EUR
+Status: Booked
+
+SlotIndex: 20202
+Date: 2026-06-02
+Planned Start: 18.46
+Program Code: NEWS-EVE
+Program Name: Evening News
+Break #: 2
+Break Type: Premium
+Position: 2
+Duration (s): 30
+Rate Card: Top
+Base Price: 1500
+Currency: EUR
+Status: Reserved

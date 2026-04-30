@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>13001</slotIndex>
+    <date>2026-05-10</date>
+    <plannedStart>08:45:00</plannedStart>
+    <programCode>SUN-WORSHIP</programCode>
+    <programName>Sunday Worship</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>15</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>520</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>13002</slotIndex>
+    <date>2026-05-10</date>
+    <plannedStart>11:15:00</plannedStart>
+    <programCode>DOCU-LBR</programCode>
+    <programName>Sunday Documentary</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>980</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>13003</slotIndex>
+    <date>2026-05-10</date>
+    <plannedStart>14:45:00</plannedStart>
+    <programCode>CONC-SPC</programCode>
+    <programName>Concert Special</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1450</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>13004</slotIndex>
+    <date>2026-05-10</date>
+    <plannedStart>18:00:00</plannedStart>
+    <programCode>FAM-MOV</programCode>
+    <programName>Family Movie</programName>
+    <breakNumber>3</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>60</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2250</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>13005</slotIndex>
+    <date>2026-05-10</date>
+    <plannedStart>20:45:00</plannedStart>
+    <programCode>NEWS-EVE</programCode>
+    <programName>Sunday Evening News</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1530</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>13006</slotIndex>
+    <date>2026-05-10</date>
+    <plannedStart>22:45:00</plannedStart>
+    <programCode>CRIME-S1</programCode>
+    <programName>Crime Series</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2050</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+</slots>

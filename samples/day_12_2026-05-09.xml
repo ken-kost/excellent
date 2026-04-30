@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>12901</slotIndex>
+    <date>2026-05-09</date>
+    <plannedStart>08:30:00</plannedStart>
+    <programCode>KIDS-SAT</programCode>
+    <programName>Kids Saturday</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>20</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>620</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>12902</slotIndex>
+    <date>2026-05-09</date>
+    <plannedStart>12:00:00</plannedStart>
+    <programCode>SPORT-LV</programCode>
+    <programName>Sports Live</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>60</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>3050</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>12903</slotIndex>
+    <date>2026-05-09</date>
+    <plannedStart>15:15:00</plannedStart>
+    <programCode>FOOT-MTC</programCode>
+    <programName>Football Match</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2750</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>12904</slotIndex>
+    <date>2026-05-09</date>
+    <plannedStart>18:45:00</plannedStart>
+    <programCode>FAM-MOV</programCode>
+    <programName>Family Movie</programName>
+    <breakNumber>3</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>60</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2420</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>12905</slotIndex>
+    <date>2026-05-09</date>
+    <plannedStart>21:45:00</plannedStart>
+    <programCode>SAT-NIGHT</programCode>
+    <programName>Saturday Night Live</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1750</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>12906</slotIndex>
+    <date>2026-05-09</date>
+    <plannedStart>23:30:00</plannedStart>
+    <programCode>LATE-MOV</programCode>
+    <programName>Late Movie</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>930</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+</slots>

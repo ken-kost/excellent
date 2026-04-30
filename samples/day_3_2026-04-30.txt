@@ -1,0 +1,83 @@
+SlotIndex: 30301
+Date: 2026-04-30
+Planned Start: 07.10
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Premium
+Base Price: 600
+Currency: EUR
+Status: Booked
+
+SlotIndex: 30302
+Date: 2026-04-30
+Planned Start: 10.05
+Program Code: DOCU-NAT
+Program Name: Nature Documentary
+Break #: 2
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 1000
+Currency: EUR
+Status: Open
+
+SlotIndex: 30303
+Date: 2026-04-30
+Planned Start: 13.45
+Program Code: SOAP-OP
+Program Name: Soap Opera
+Break #: 3
+Break Type: Standard
+Position: 2
+Duration (s): 20
+Rate Card: Standard
+Base Price: 750
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 30304
+Date: 2026-04-30
+Planned Start: 17.30
+Program Code: KIDS-BLK
+Program Name: Kids Block
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Standard
+Base Price: 500
+Currency: EUR
+Status: Open
+
+SlotIndex: 30305
+Date: 2026-04-30
+Planned Start: 20.15
+Program Code: MOV-NIGHT
+Program Name: Movie Night
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 2500
+Currency: EUR
+Status: Booked
+
+SlotIndex: 30306
+Date: 2026-04-30
+Planned Start: 23.00
+Program Code: LATE-SHW
+Program Name: Late Show
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 700
+Currency: EUR
+Status: Open

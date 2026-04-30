@@ -1,0 +1,122 @@
+## `msgid`s in this file come from POT (.pot) files.
+##
+## Do not add, change, or remove `msgid`s manually here as
+## they're tied to the ones in the corresponding POT file
+## (with the same domain).
+##
+## Use `mix gettext.extract --merge` or `mix gettext.merge`
+## to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: hr\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+## From Ecto.Changeset.cast/4
+msgid "can't be blank"
+msgstr "ne smije biti prazno"
+
+## From Ecto.Changeset.unique_constraint/3
+msgid "has already been taken"
+msgstr "već je zauzeto"
+
+## From Ecto.Changeset.put_change/3
+msgid "is invalid"
+msgstr "nije ispravno"
+
+## From Ecto.Changeset.validate_acceptance/3
+msgid "must be accepted"
+msgstr "mora biti prihvaćeno"
+
+## From Ecto.Changeset.validate_format/3
+msgid "has invalid format"
+msgstr "neispravan format"
+
+## From Ecto.Changeset.validate_subset/3
+msgid "has an invalid entry"
+msgstr "sadrži neispravan unos"
+
+## From Ecto.Changeset.validate_exclusion/3
+msgid "is reserved"
+msgstr "rezervirano"
+
+## From Ecto.Changeset.validate_confirmation/3
+msgid "does not match confirmation"
+msgstr "ne odgovara potvrdi"
+
+## From Ecto.Changeset.no_assoc_constraint/3
+msgid "is still associated with this entry"
+msgstr "još uvijek je povezano s ovim unosom"
+
+msgid "are still associated with this entry"
+msgstr "još uvijek su povezani s ovim unosom"
+
+## From Ecto.Changeset.validate_length/3
+msgid "should have %{count} item(s)"
+msgid_plural "should have %{count} item(s)"
+msgstr[0] "trebao bi imati %{count} stavku"
+msgstr[1] "trebao bi imati %{count} stavke"
+msgstr[2] "trebao bi imati %{count} stavki"
+
+msgid "should be %{count} character(s)"
+msgid_plural "should be %{count} character(s)"
+msgstr[0] "treba imati %{count} znak"
+msgstr[1] "treba imati %{count} znaka"
+msgstr[2] "treba imati %{count} znakova"
+
+msgid "should be %{count} byte(s)"
+msgid_plural "should be %{count} byte(s)"
+msgstr[0] "treba imati %{count} bajt"
+msgstr[1] "treba imati %{count} bajta"
+msgstr[2] "treba imati %{count} bajtova"
+
+msgid "should have at least %{count} item(s)"
+msgid_plural "should have at least %{count} item(s)"
+msgstr[0] "treba imati barem %{count} stavku"
+msgstr[1] "treba imati barem %{count} stavke"
+msgstr[2] "treba imati barem %{count} stavki"
+
+msgid "should be at least %{count} character(s)"
+msgid_plural "should be at least %{count} character(s)"
+msgstr[0] "treba imati barem %{count} znak"
+msgstr[1] "treba imati barem %{count} znaka"
+msgstr[2] "treba imati barem %{count} znakova"
+
+msgid "should be at least %{count} byte(s)"
+msgid_plural "should be at least %{count} byte(s)"
+msgstr[0] "treba imati barem %{count} bajt"
+msgstr[1] "treba imati barem %{count} bajta"
+msgstr[2] "treba imati barem %{count} bajtova"
+
+msgid "should have at most %{count} item(s)"
+msgid_plural "should have at most %{count} item(s)"
+msgstr[0] "smije imati najviše %{count} stavku"
+msgstr[1] "smije imati najviše %{count} stavke"
+msgstr[2] "smije imati najviše %{count} stavki"
+
+msgid "should be at most %{count} character(s)"
+msgid_plural "should be at most %{count} character(s)"
+msgstr[0] "smije imati najviše %{count} znak"
+msgstr[1] "smije imati najviše %{count} znaka"
+msgstr[2] "smije imati najviše %{count} znakova"
+
+msgid "should be at most %{count} byte(s)"
+msgid_plural "should be at most %{count} byte(s)"
+msgstr[0] "smije imati najviše %{count} bajt"
+msgstr[1] "smije imati najviše %{count} bajta"
+msgstr[2] "smije imati najviše %{count} bajtova"
+
+## From Ecto.Changeset.validate_number/3
+msgid "must be less than %{number}"
+msgstr "mora biti manje od %{number}"
+
+msgid "must be greater than %{number}"
+msgstr "mora biti veće od %{number}"
+
+msgid "must be less than or equal to %{number}"
+msgstr "mora biti manje ili jednako %{number}"
+
+msgid "must be greater than or equal to %{number}"
+msgstr "mora biti veće ili jednako %{number}"
+
+msgid "must be equal to %{number}"
+msgstr "mora biti jednako %{number}"

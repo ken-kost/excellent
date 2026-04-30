@@ -1,0 +1,83 @@
+SlotIndex: 13001
+Date: 2026-05-10
+Planned Start: 08.30
+Program Code: SUN-WORSHIP
+Program Name: Sunday Worship
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Standard
+Base Price: 500
+Currency: EUR
+Status: Open
+
+SlotIndex: 13002
+Date: 2026-05-10
+Planned Start: 11.00
+Program Code: DOCU-LBR
+Program Name: Sunday Documentary
+Break #: 2
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 950
+Currency: EUR
+Status: Booked
+
+SlotIndex: 13003
+Date: 2026-05-10
+Planned Start: 14.30
+Program Code: CONC-SPC
+Program Name: Concert Special
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1400
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 13004
+Date: 2026-05-10
+Planned Start: 17.45
+Program Code: FAM-MOV
+Program Name: Family Movie
+Break #: 3
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 2200
+Currency: EUR
+Status: Booked
+
+SlotIndex: 13005
+Date: 2026-05-10
+Planned Start: 20.30
+Program Code: NEWS-EVE
+Program Name: Sunday Evening News
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1500
+Currency: EUR
+Status: Booked
+
+SlotIndex: 13006
+Date: 2026-05-10
+Planned Start: 22.30
+Program Code: CRIME-S1
+Program Name: Crime Series
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 45
+Rate Card: Top
+Base Price: 2000
+Currency: EUR
+Status: Open

@@ -1,0 +1,41 @@
+Šifra slota: 90901
+Datum: 2026-04-30
+Planirani početak: 14.30
+Šifra programa: HRV-PROG
+Naziv programa: Hrvatska emisija
+Broj bloka: 3
+Vrsta bloka: Premium
+Pozicija: 2
+Trajanje: 30
+Cjenik: Top
+Cijena: 1500
+Valuta: EUR
+Status: Open
+
+Šifra slota: 90902
+Datum: 2026-04-30
+Planirani početak: 16.00
+Šifra programa: VIJ-DAN
+Naziv programa: Dnevnik
+Broj bloka: 1
+Vrsta bloka: Premium
+Pozicija: 1
+Trajanje (s): 45
+Cjenik: Top
+Cijena: 1800
+Valuta: EUR
+Status: Booked
+
+Šifra slota: 90903
+Datum: 2026-04-30
+Planirani početak: 19.30
+Šifra programa: TV-NOC
+Naziv programa: Noćna emisija
+Broj bloka: 2
+Vrsta bloka: Standard
+Pozicija: 1
+Trajanje: 20
+Cjenik: Standard
+Osnovna cijena: 950
+Valuta: EUR
+Status: Reserved

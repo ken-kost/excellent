@@ -1,16 +1,6 @@
 import Config
 config :ash, policies: [show_policy_breakdowns?: true]
 
-# Configure your database
-config :excellent, Excellent.Repo,
-  username: "postgres",
-  password: "postgres",
-  hostname: "localhost",
-  database: "excellent_dev",
-  stacktrace: true,
-  show_sensitive_data_on_connection_error: true,
-  pool_size: 10
-
 # For development, we disable any cache and enable
 # debugging and code reloading.
 #
@@ -68,8 +58,8 @@ config :excellent, ExcellentWeb.Endpoint,
     ]
   ]
 
-# Enable dev routes for dashboard and mailbox
-config :excellent, dev_routes: true, token_signing_secret: "iG5eKpRK2cCKSKhIvd0ykMyPiWhQG//U"
+# Enable dev routes for dashboard
+config :excellent, dev_routes: true
 
 # Do not include metadata nor timestamps in development logs
 config :logger, :default_formatter, format: "[$level] $message\n"
@@ -89,5 +79,3 @@ config :phoenix_live_view,
   # Enable helpful, but potentially expensive runtime checks
   enable_expensive_runtime_checks: true
 
-# Disable swoosh api client as it is only required for production adapters.
-config :swoosh, :api_client, false

@@ -1,0 +1,83 @@
+SlotIndex: 10701
+Date: 2026-05-07
+Planned Start: 06.30
+Program Code: SUNRISE
+Program Name: Sunrise Magazine
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Standard
+Base Price: 550
+Currency: EUR
+Status: Open
+
+SlotIndex: 10702
+Date: 2026-05-07
+Planned Start: 09.45
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 2
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Premium
+Base Price: 950
+Currency: EUR
+Status: Booked
+
+SlotIndex: 10703
+Date: 2026-05-07
+Planned Start: 13.00
+Program Code: NEWS-MID
+Program Name: Midday News
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1150
+Currency: EUR
+Status: Booked
+
+SlotIndex: 10704
+Date: 2026-05-07
+Planned Start: 16.15
+Program Code: SPORT-HL
+Program Name: Sports Highlights
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1300
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 10705
+Date: 2026-05-07
+Planned Start: 19.30
+Program Code: NEWS-EVE
+Program Name: Evening News
+Break #: 3
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1600
+Currency: EUR
+Status: Booked
+
+SlotIndex: 10706
+Date: 2026-05-07
+Planned Start: 22.45
+Program Code: LATE-MOV
+Program Name: Late Movie
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 45
+Rate Card: Standard
+Base Price: 900
+Currency: EUR
+Status: Open

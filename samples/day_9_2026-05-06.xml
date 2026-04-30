@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>90601</slotIndex>
+    <date>2026-05-06</date>
+    <plannedStart>07:15:00</plannedStart>
+    <programCode>MORN-SHOW</programCode>
+    <programName>Morning Show</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>15</durationSeconds>
+    <rateCard>Premium</rateCard>
+    <basePrice>620</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>90602</slotIndex>
+    <date>2026-05-06</date>
+    <plannedStart>10:45:00</plannedStart>
+    <programCode>DAY-DRAMA</programCode>
+    <programName>Daytime Drama</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>970</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>90603</slotIndex>
+    <date>2026-05-06</date>
+    <plannedStart>13:30:00</plannedStart>
+    <programCode>NEWS-MID</programCode>
+    <programName>Midday News</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1180</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>90604</slotIndex>
+    <date>2026-05-06</date>
+    <plannedStart>17:00:00</plannedStart>
+    <programCode>TALK-AFT</programCode>
+    <programName>Afternoon Talk</programName>
+    <breakNumber>3</breakNumber>
+    <breakType>Standard</breakType>
+    <position>2</position>
+    <durationSeconds>25</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>880</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>90605</slotIndex>
+    <date>2026-05-06</date>
+    <plannedStart>20:00:00</plannedStart>
+    <programCode>CRIME-S2</programCode>
+    <programName>Crime Drama</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2150</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+</slots>

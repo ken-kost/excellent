@@ -104,3 +104,135 @@
 [data-phx-session], [data-phx-teleported-src] { display: contents }
 
 /* This file is for your main application CSS */
+
+@keyframes green-gradient-flow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.green-gradient-text,
+.green-gradient-mask {
+  background-image: linear-gradient(
+    90deg,
+    oklch(32% 0.10 150),
+    oklch(58% 0.18 145),
+    oklch(45% 0.16 158),
+    oklch(62% 0.18 140),
+    oklch(32% 0.10 150)
+  );
+  background-size: 300% 100%;
+  animation: green-gradient-flow 8s ease-in-out infinite;
+}
+
+.green-gradient-text {
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.green-gradient-mask {
+  display: inline-block;
+  width: 32px;
+  height: 22px;
+  -webkit-mask: var(--logo-url) no-repeat center / contain;
+  mask: var(--logo-url) no-repeat center / contain;
+}
+
+/* Chaotic liquid-mixing gradients for the import buttons.
+   Each button has its own keyframe path, duration and easing so the
+   four colored blobs in each button drift along uncorrelated trajectories
+   and the three buttons never visibly sync up. */
+@keyframes liquid-mix-green {
+  0%   { background-position:   0%   0%, 100% 100%,  60%  30%,  30%  70%; }
+  9%   { background-position:  72%  18%,  28%  82%,  10%  55%,  85%  40%; }
+  19%  { background-position:  35%  88%,  90%  25%,  78%  62%,  12%  20%; }
+  28%  { background-position:  88%  55%,  20%  45%,  40%   8%,  68%  92%; }
+  37%  { background-position:  18%  62%,  62%  18%,  92%  78%,  45%  35%; }
+  46%  { background-position:  55%  12%,  48%  88%,  22%  72%,  92%  58%; }
+  55%  { background-position:  82%  82%,  12%  18%,  58%  42%,  35%  78%; }
+  64%  { background-position:  25%  35%,  78%  72%,  85%  18%,  18%  62%; }
+  73%  { background-position:  62%  72%,  35%  28%,  15%  88%,  82%  15%; }
+  82%  { background-position:  92%  28%,   8%  62%,  48%  82%,  58%  48%; }
+  91%  { background-position:  42%  48%,  72%  82%,  78%  35%,  22%  88%; }
+  100% { background-position:   0%   0%, 100% 100%,  60%  30%,  30%  70%; }
+}
+
+@keyframes liquid-mix-blue {
+  0%   { background-position:  85%  20%,  15%  85%,  40%  60%,  70%  10%; }
+  8%   { background-position:  20%  45%,  78%  35%,  12%  78%,  88%  62%; }
+  17%  { background-position:  68%  82%,  32%  12%,  90%  48%,  18%  30%; }
+  25%  { background-position:  12%  62%,  88%  48%,  55%  90%,  42%  18%; }
+  34%  { background-position:  90%  35%,  10%  72%,  28%  20%,  62%  88%; }
+  43%  { background-position:  45%  90%,  62%  10%,  82%  72%,  15%  48%; }
+  51%  { background-position:  78%  18%,  22%  82%,  18%  35%,  88%  78%; }
+  60%  { background-position:  18%  78%,  82%  22%,  72%  18%,  28%  62%; }
+  68%  { background-position:  62%  42%,  38%  62%,  10%  88%,  90%  22%; }
+  77%  { background-position:  88%  68%,  12%  32%,  48%  12%,  52%  82%; }
+  85%  { background-position:  32%  22%,  68%  78%,  85%  62%,  20%  42%; }
+  94%  { background-position:  52%  58%,  48%  42%,  22%  48%,  78%  72%; }
+  100% { background-position:  85%  20%,  15%  85%,  40%  60%,  70%  10%; }
+}
+
+@keyframes liquid-mix-purple {
+  0%   { background-position:  50%  10%,  50%  90%,  10%  50%,  90%  50%; }
+  7%   { background-position:  82%  62%,  18%  38%,  72%  20%,  28%  82%; }
+  15%  { background-position:  22%  82%,  78%  18%,  88%  72%,  12%  28%; }
+  23%  { background-position:  90%  30%,  10%  70%,  35%  85%,  65%  15%; }
+  31%  { background-position:  38%  18%,  62%  82%,  82%  42%,  18%  72%; }
+  39%  { background-position:  72%  88%,  28%  12%,  20%  62%,  85%  38%; }
+  47%  { background-position:  10%  42%,  90%  58%,  60%  10%,  40%  90%; }
+  55%  { background-position:  62%  72%,  38%  28%,  18%  82%,  82%  18%; }
+  63%  { background-position:  25%  62%,  75%  38%,  92%  28%,   8%  72%; }
+  71%  { background-position:  88%  18%,  12%  82%,  45%  72%,  55%  28%; }
+  79%  { background-position:  42%  35%,  58%  65%,  78%  88%,  22%  12%; }
+  87%  { background-position:  78%  48%,  22%  52%,  12%  18%,  88%  82%; }
+  95%  { background-position:  18%  28%,  82%  72%,  62%  55%,  38%  45%; }
+  100% { background-position:  50%  10%,  50%  90%,  10%  50%,  90%  50%; }
+}
+
+.btn-green-gradient,
+.btn-blue-gradient,
+.btn-purple-gradient {
+  background-repeat: no-repeat;
+  background-size: 220% 220%, 260% 260%, 190% 190%, 240% 240%;
+  color: white;
+  border-color: transparent;
+  isolation: isolate;
+}
+
+.btn-green-gradient {
+  background-color: oklch(38% 0.12 152);
+  background-image:
+    radial-gradient(circle at 50% 50%, oklch(78% 0.20 138) 0%, transparent 42%),
+    radial-gradient(circle at 50% 50%, oklch(55% 0.18 148) 0%, transparent 48%),
+    radial-gradient(circle at 50% 50%, oklch(42% 0.16 162) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, oklch(68% 0.22 130) 0%, transparent 40%);
+  animation: liquid-mix-green 31s cubic-bezier(0.65, 0.05, 0.35, 0.95) -7s infinite;
+}
+
+.btn-blue-gradient {
+  background-color: oklch(36% 0.14 252);
+  background-image:
+    radial-gradient(circle at 50% 50%, oklch(72% 0.20 238) 0%, transparent 42%),
+    radial-gradient(circle at 50% 50%, oklch(55% 0.22 248) 0%, transparent 48%),
+    radial-gradient(circle at 50% 50%, oklch(42% 0.18 260) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, oklch(68% 0.24 228) 0%, transparent 40%);
+  animation: liquid-mix-blue 41s cubic-bezier(0.45, 0.15, 0.55, 0.85) -19s infinite;
+}
+
+.btn-purple-gradient {
+  background-color: oklch(36% 0.18 305);
+  background-image:
+    radial-gradient(circle at 50% 50%, oklch(72% 0.22 295) 0%, transparent 42%),
+    radial-gradient(circle at 50% 50%, oklch(54% 0.24 302) 0%, transparent 48%),
+    radial-gradient(circle at 50% 50%, oklch(44% 0.20 318) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, oklch(68% 0.26 285) 0%, transparent 40%);
+  animation: liquid-mix-purple 53s cubic-bezier(0.55, 0.10, 0.45, 0.90) -34s infinite;
+}
+
+.btn-green-gradient:hover,
+.btn-blue-gradient:hover,
+.btn-purple-gradient:hover {
+  filter: brightness(1.08);
+}

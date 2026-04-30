@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>11801</slotIndex>
+    <date>2026-05-08</date>
+    <plannedStart>07:15:00</plannedStart>
+    <programCode>MORN-SHOW</programCode>
+    <programName>Morning Show</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>15</durationSeconds>
+    <rateCard>Premium</rateCard>
+    <basePrice>720</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>11802</slotIndex>
+    <date>2026-05-08</date>
+    <plannedStart>10:45:00</plannedStart>
+    <programCode>LIFE-MIX</programCode>
+    <programName>Lifestyle Mix</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>25</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>870</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>11803</slotIndex>
+    <date>2026-05-08</date>
+    <plannedStart>12:45:00</plannedStart>
+    <programCode>NEWS-MID</programCode>
+    <programName>Midday News</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1230</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>11804</slotIndex>
+    <date>2026-05-08</date>
+    <plannedStart>17:30:00</plannedStart>
+    <programCode>TALK-AFT</programCode>
+    <programName>Afternoon Talk</programName>
+    <breakNumber>3</breakNumber>
+    <breakType>Standard</breakType>
+    <position>2</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Premium</rateCard>
+    <basePrice>1120</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>11805</slotIndex>
+    <date>2026-05-08</date>
+    <plannedStart>20:30:00</plannedStart>
+    <programCode>FAM-MOV</programCode>
+    <programName>Family Movie</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>60</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>2350</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>11806</slotIndex>
+    <date>2026-05-08</date>
+    <plannedStart>23:45:00</plannedStart>
+    <programCode>LATE-TLK</programCode>
+    <programName>Late Talk</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>970</basePrice>
+    <currency>EUR</currency>
+    <status>Cancelled</status>
+  </slot>
+</slots>

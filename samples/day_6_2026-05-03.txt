@@ -1,0 +1,83 @@
+SlotIndex: 60601
+Date: 2026-05-03
+Planned Start: 09.15
+Program Code: FAM-BRNCH
+Program Name: Family Brunch
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 800
+Currency: EUR
+Status: Open
+
+SlotIndex: 60602
+Date: 2026-05-03
+Planned Start: 12.45
+Program Code: REL-SVC
+Program Name: Religious Service
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 600
+Currency: EUR
+Status: Closed
+
+SlotIndex: 60603
+Date: 2026-05-03
+Planned Start: 15.30
+Program Code: SUN-MOV
+Program Name: Sunday Movie
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 2200
+Currency: EUR
+Status: Booked
+
+SlotIndex: 60604
+Date: 2026-05-03
+Planned Start: 18.30
+Program Code: SUN-NEWS
+Program Name: Sunday News
+Break #: 3
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1500
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 60605
+Date: 2026-05-03
+Planned Start: 21.00
+Program Code: DRA-MINI
+Program Name: Drama Mini-Series
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 45
+Rate Card: Top
+Base Price: 2000
+Currency: EUR
+Status: Booked
+
+SlotIndex: 60606
+Date: 2026-05-03
+Planned Start: 23.30
+Program Code: MUS-SPC
+Program Name: Music Special
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 950
+Currency: EUR
+Status: Cancelled

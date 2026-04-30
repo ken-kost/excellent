@@ -1,0 +1,83 @@
+SlotIndex: 70701
+Date: 2026-05-04
+Planned Start: 07.30
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Premium
+Base Price: 650
+Currency: EUR
+Status: Open
+
+SlotIndex: 70702
+Date: 2026-05-04
+Planned Start: 10.00
+Program Code: LIFE-MIX
+Program Name: Lifestyle Mix
+Break #: 2
+Break Type: Standard
+Position: 1
+Duration (s): 25
+Rate Card: Standard
+Base Price: 950
+Currency: EUR
+Status: Booked
+
+SlotIndex: 70703
+Date: 2026-05-04
+Planned Start: 13.15
+Program Code: COOK
+Program Name: Cooking with Friends
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 20
+Rate Card: Standard
+Base Price: 800
+Currency: EUR
+Status: Open
+
+SlotIndex: 70704
+Date: 2026-05-04
+Planned Start: 17.00
+Program Code: TALK-AFT
+Program Name: Afternoon Talk
+Break #: 2
+Break Type: Standard
+Position: 2
+Duration (s): 30
+Rate Card: Premium
+Base Price: 1100
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 70705
+Date: 2026-05-04
+Planned Start: 19.45
+Program Code: NEWS-EVE
+Program Name: Evening News
+Break #: 3
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1600
+Currency: EUR
+Status: Booked
+
+SlotIndex: 70706
+Date: 2026-05-04
+Planned Start: 22.30
+Program Code: CRIME-S2
+Program Name: Crime Drama
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 45
+Rate Card: Top
+Base Price: 2100
+Currency: EUR
+Status: Open

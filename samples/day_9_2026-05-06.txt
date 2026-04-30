@@ -1,0 +1,69 @@
+Šifra slota: 90601
+Datum: 2026-05-06
+Planirani početak: 07.00
+Šifra programa: MORN-SHOW
+Naziv programa: Morning Show
+Broj bloka: 1
+Vrsta bloka: Standard
+Pozicija: 1
+Trajanje: 15
+Cjenik: Premium
+Cijena: 600
+Valuta: EUR
+Status: Open
+
+Šifra slota: 90602
+Datum: 2026-05-06
+Planirani početak: 10.30
+Šifra programa: DAY-DRAMA
+Naziv programa: Daytime Drama
+Broj bloka: 2
+Vrsta bloka: Standard
+Pozicija: 1
+Trajanje (s): 30
+Cjenik: Standard
+Osnovna cijena: 950
+Valuta: EUR
+Status: Booked
+
+Šifra slota: 90603
+Datum: 2026-05-06
+Planirani početak: 13.45
+Šifra programa: NEWS-MID
+Naziv programa: Midday News
+Broj bloka: 1
+Vrsta bloka: Premium
+Pozicija: 1
+Trajanje: 30
+Cjenik: Top
+Cijena: 1100
+Valuta: EUR
+Status: Reserved
+
+Šifra slota: 90604
+Datum: 2026-05-06
+Planirani početak: 17.20
+Šifra programa: TALK-AFT
+Naziv programa: Afternoon Talk
+Broj bloka: 3
+Vrsta bloka: Standard
+Pozicija: 2
+Trajanje: 25
+Cjenik: Standard
+Cijena: 850
+Valuta: EUR
+Status: Open
+
+Šifra slota: 90605
+Datum: 2026-05-06
+Planirani početak: 20.15
+Šifra programa: CRIME-S2
+Naziv programa: Crime Drama
+Broj bloka: 1
+Vrsta bloka: Premium
+Pozicija: 1
+Trajanje: 45
+Cjenik: Top
+Cijena: 2100
+Valuta: EUR
+Status: Booked

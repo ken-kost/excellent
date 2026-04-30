@@ -1,0 +1,69 @@
+SlotIndex: 40401
+Date: 2026-05-01
+Planned Start: 09.00
+Program Code: CONC-SPC
+Program Name: Concert Special
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1800
+Currency: EUR
+Status: Booked
+
+SlotIndex: 40402
+Date: 2026-05-01
+Planned Start: 12.30
+Program Code: HOL-COV
+Program Name: Holiday Coverage
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 45
+Rate Card: Top
+Base Price: 1300
+Currency: EUR
+Status: Open
+
+SlotIndex: 40403
+Date: 2026-05-01
+Planned Start: 16.00
+Program Code: DOCU-LBR
+Program Name: Labour History Documentary
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 30
+Rate Card: Standard
+Base Price: 1100
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 40404
+Date: 2026-05-01
+Planned Start: 19.30
+Program Code: FEST-LIVE
+Program Name: Spring Festival Live
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 2200
+Currency: EUR
+Status: Booked
+
+SlotIndex: 40405
+Date: 2026-05-01
+Planned Start: 22.00
+Program Code: CONC-ENC
+Program Name: Concert Encore
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 45
+Rate Card: Premium
+Base Price: 1500
+Currency: EUR
+Status: Open

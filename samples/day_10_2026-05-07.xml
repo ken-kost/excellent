@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<slots>
+  <slot>
+    <slotIndex>10701</slotIndex>
+    <date>2026-05-07</date>
+    <plannedStart>06:45:00</plannedStart>
+    <programCode>SUNRISE</programCode>
+    <programName>Sunrise Magazine</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>15</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>570</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+  <slot>
+    <slotIndex>10702</slotIndex>
+    <date>2026-05-07</date>
+    <plannedStart>10:00:00</plannedStart>
+    <programCode>MORN-SHOW</programCode>
+    <programName>Morning Show</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Premium</rateCard>
+    <basePrice>980</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>10703</slotIndex>
+    <date>2026-05-07</date>
+    <plannedStart>13:15:00</plannedStart>
+    <programCode>NEWS-MID</programCode>
+    <programName>Midday News</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1170</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>10704</slotIndex>
+    <date>2026-05-07</date>
+    <plannedStart>16:30:00</plannedStart>
+    <programCode>SPORT-HL</programCode>
+    <programName>Sports Highlights</programName>
+    <breakNumber>2</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1320</basePrice>
+    <currency>EUR</currency>
+    <status>Reserved</status>
+  </slot>
+  <slot>
+    <slotIndex>10705</slotIndex>
+    <date>2026-05-07</date>
+    <plannedStart>19:45:00</plannedStart>
+    <programCode>NEWS-EVE</programCode>
+    <programName>Evening News</programName>
+    <breakNumber>3</breakNumber>
+    <breakType>Premium</breakType>
+    <position>1</position>
+    <durationSeconds>30</durationSeconds>
+    <rateCard>Top</rateCard>
+    <basePrice>1620</basePrice>
+    <currency>EUR</currency>
+    <status>Booked</status>
+  </slot>
+  <slot>
+    <slotIndex>10706</slotIndex>
+    <date>2026-05-07</date>
+    <plannedStart>23:00:00</plannedStart>
+    <programCode>LATE-MOV</programCode>
+    <programName>Late Movie</programName>
+    <breakNumber>1</breakNumber>
+    <breakType>Standard</breakType>
+    <position>1</position>
+    <durationSeconds>45</durationSeconds>
+    <rateCard>Standard</rateCard>
+    <basePrice>910</basePrice>
+    <currency>EUR</currency>
+    <status>Open</status>
+  </slot>
+</slots>

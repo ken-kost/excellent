@@ -1,0 +1,83 @@
+SlotIndex: 11801
+Date: 2026-05-08
+Planned Start: 07.00
+Program Code: MORN-SHOW
+Program Name: Morning Show
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Premium
+Base Price: 700
+Currency: EUR
+Status: Booked
+
+SlotIndex: 11802
+Date: 2026-05-08
+Planned Start: 10.30
+Program Code: LIFE-MIX
+Program Name: Lifestyle Mix
+Break #: 2
+Break Type: Standard
+Position: 1
+Duration (s): 25
+Rate Card: Standard
+Base Price: 850
+Currency: EUR
+Status: Open
+
+SlotIndex: 11803
+Date: 2026-05-08
+Planned Start: 12.30
+Program Code: NEWS-MID
+Program Name: Midday News
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1200
+Currency: EUR
+Status: Booked
+
+SlotIndex: 11804
+Date: 2026-05-08
+Planned Start: 17.45
+Program Code: TALK-AFT
+Program Name: Afternoon Talk
+Break #: 3
+Break Type: Standard
+Position: 2
+Duration (s): 30
+Rate Card: Premium
+Base Price: 1100
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 11805
+Date: 2026-05-08
+Planned Start: 20.15
+Program Code: FAM-MOV
+Program Name: Family Movie
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 2300
+Currency: EUR
+Status: Booked
+
+SlotIndex: 11806
+Date: 2026-05-08
+Planned Start: 23.30
+Program Code: LATE-TLK
+Program Name: Late Talk
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 45
+Rate Card: Standard
+Base Price: 950
+Currency: EUR
+Status: Cancelled

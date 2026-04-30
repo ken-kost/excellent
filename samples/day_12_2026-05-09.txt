@@ -1,0 +1,83 @@
+SlotIndex: 12901
+Date: 2026-05-09
+Planned Start: 08.15
+Program Code: KIDS-SAT
+Program Name: Kids Saturday
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 20
+Rate Card: Standard
+Base Price: 600
+Currency: EUR
+Status: Open
+
+SlotIndex: 12902
+Date: 2026-05-09
+Planned Start: 11.45
+Program Code: SPORT-LV
+Program Name: Sports Live
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 60
+Rate Card: Top
+Base Price: 3000
+Currency: EUR
+Status: Booked
+
+SlotIndex: 12903
+Date: 2026-05-09
+Planned Start: 15.00
+Program Code: FOOT-MTC
+Program Name: Football Match
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 45
+Rate Card: Top
+Base Price: 2700
+Currency: EUR
+Status: Booked
+
+Šifra slota: 12904
+Datum: 2026-05-09
+Planirani početak: 18.30
+Šifra programa: FAM-MOV
+Naziv programa: Family Movie
+Broj bloka: 3
+Vrsta bloka: Premium
+Pozicija: 1
+Trajanje: 60
+Cjenik: Top
+Cijena: 2400
+Valuta: EUR
+Status: Reserved
+
+SlotIndex: 12905
+Date: 2026-05-09
+Planned Start: 21.30
+Program Code: SAT-NIGHT
+Program Name: Saturday Night Live
+Break #: 1
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1700
+Currency: EUR
+Status: Open
+
+SlotIndex: 12906
+Date: 2026-05-09
+Planned Start: 23.45
+Program Code: LATE-MOV
+Program Name: Late Movie
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 45
+Rate Card: Standard
+Base Price: 900
+Currency: EUR
+Status: Open

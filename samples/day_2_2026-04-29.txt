@@ -1,0 +1,83 @@
+SlotIndex: 20201
+Date: 2026-04-29
+Planned Start: 06.45
+Program Code: SUNRISE
+Program Name: Sunrise Magazine
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 15
+Rate Card: Standard
+Base Price: 550
+Currency: EUR
+Status: Open
+
+SlotIndex: 20202
+Date: 2026-04-29
+Planned Start: 08.15
+Program Code: COOK
+Program Name: Cooking with Friends
+Break #: 2
+Break Type: Standard
+Position: 1
+Duration (s): 25
+Rate Card: Standard
+Base Price: 700
+Currency: EUR
+Status: Closed
+
+SlotIndex: 20203
+Date: 2026-04-29
+Planned Start: 11.20
+Program Code: LIFE-MIX
+Program Name: Lifestyle Mix
+Break #: 1
+Break Type: Standard
+Position: 2
+Duration (s): 20
+Rate Card: Standard
+Base Price: 850
+Currency: EUR
+Status: Booked
+
+SlotIndex: 20204
+Date: 2026-04-29
+Planned Start: 14.30
+Program Code: SPORT-HL
+Program Name: Sports Highlights
+Break #: 2
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1200
+Currency: EUR
+Status: Open
+
+SlotIndex: 20205
+Date: 2026-04-29
+Planned Start: 19.00
+Program Code: QUIZ-NT
+Program Name: Quiz Night
+Break #: 3
+Break Type: Premium
+Position: 1
+Duration (s): 30
+Rate Card: Top
+Base Price: 1400
+Currency: EUR
+Status: Reserved
+
+SlotIndex: 20206
+Date: 2026-04-29
+Planned Start: 22.30
+Program Code: LATE-TLK
+Program Name: Late Talk
+Break #: 1
+Break Type: Standard
+Position: 1
+Duration (s): 45
+Rate Card: Standard
+Base Price: 900
+Currency: EUR
+Status: Cancelled

@@ -9,19 +9,9 @@ defmodule Excellent.Application do
   def start(_type, _args) do
     children = [
       ExcellentWeb.Telemetry,
-      Excellent.Repo,
       {DNSCluster, query: Application.get_env(:excellent, :dns_cluster_query) || :ignore},
-      {Oban,
-       AshOban.config(
-         Application.fetch_env!(:excellent, :ash_domains),
-         Application.fetch_env!(:excellent, Oban)
-       )},
       {Phoenix.PubSub, name: Excellent.PubSub},
-      # Start a worker by calling: Excellent.Worker.start_link(arg)
-      # {Excellent.Worker, arg},
-      # Start to serve requests, typically the last entry
-      ExcellentWeb.Endpoint,
-      {AshAuthentication.Supervisor, [otp_app: :excellent]}
+      ExcellentWeb.Endpoint
     ]
 
     # See https://hexdocs.pm/elixir/Supervisor.html
